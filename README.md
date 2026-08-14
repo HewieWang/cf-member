@@ -3,7 +3,7 @@
 > 基于 **Cloudflare Workers + D1** 的 Shopify 嵌入式积分忠诚度平台后端 API，对标 Smile.io 的 MVP 功能集。
 > 一套代码服务多个 Shopify 店铺（多租户 SaaS），包含商户后台与平台总后台两套 API。
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/your-username/shopify-loyalty-worker)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/HewieWang/cf-member)
 
 ---
 
@@ -63,9 +63,9 @@
 
 点击下方按钮，Cloudflare 会自动 fork 仓库到你的 GitHub，并引导你完成 Worker + D1 部署：
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/your-username/shopify-loyalty-worker)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/HewieWang/cf-member)
 
-> ⚠️ **使用一键部署前，请先把代码推送到你自己的 GitHub 公开仓库**，然后把上面按钮链接中的 `your-username/shopify-loyalty-worker` 替换为你的仓库地址。
+> ⚠️ **使用一键部署前，请确保代码已推送到你的 GitHub 公开仓库**。如需使用自己的仓库，请把上面按钮链接中的 `HewieWang/cf-member` 替换为你的仓库地址。
 
 **一键部署流程：**
 
@@ -92,8 +92,8 @@
 ### 步骤 1：克隆 & 安装依赖
 
 ```bash
-git clone https://github.com/your-username/shopify-loyalty-worker.git
-cd shopify-loyalty-worker
+git clone https://github.com/HewieWang/cf-member.git
+cd cf-member
 npm install
 ```
 
