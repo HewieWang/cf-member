@@ -1,0 +1,35 @@
+{
+  "name": "shopify-loyalty-worker",
+  "version": "1.0.0",
+  "description": "Shopify 嵌入式积分忠诚度平台后端 API (Cloudflare Workers + D1)",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler d1 migrations apply loyalty-db --remote && wrangler deploy",
+    "db:create": "wrangler d1 create loyalty-db",
+    "db:migrate": "wrangler d1 migrations apply loyalty-db --remote",
+    "db:migrate:local": "wrangler d1 migrations apply loyalty-db --local",
+    "db:init": "wrangler d1 execute loyalty-db --file=src/db/schema.sql",
+    "db:seed": "wrangler d1 execute loyalty-db --file=src/db/seed.sql",
+    "db:init:local": "wrangler d1 execute loyalty-db --local --file=src/db/schema.sql",
+    "db:seed:local": "wrangler d1 execute loyalty-db --local --file=src/db/seed.sql",
+    "types": "wrangler types",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "shopify",
+    "loyalty",
+    "points",
+    "cloudflare-workers",
+    "d1",
+    "saas"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240620.0",
+    "typescript": "^5.4.5",
+    "wrangler": "^3.60.0"
+  },
+  "dependencies": {}
+}
