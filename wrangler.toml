@@ -1,0 +1,27 @@
+name = "shopify-loyalty-worker"
+main = "src/index.ts"
+compatibility_date = "2024-06-01"
+compatibility_flags = ["nodejs_compat"]
+
+# ----------------------------------------------------------------------------
+# D1 数据库绑定
+# - 一键部署（Deploy to Cloudflare 按钮）会自动创建数据库并替换下面的 database_id
+# - 手动部署：运行 `wrangler d1 create loyalty-db`，把输出的 ID 填到 database_id
+# ----------------------------------------------------------------------------
+[[d1_databases]]
+binding = "DB"
+database_name = "loyalty-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+# 环境变量（仅默认值 / 开发环境用）
+# 生产环境敏感密钥请用 `wrangler secret put` 设置，会覆盖下面的值
+[vars]
+ADMIN_API_KEY = "change-me-to-a-secure-key"
+SHOPIFY_API_SECRET = "change-me-to-your-shopify-api-secret"
+ENVIRONMENT = "production"
+
+# 自定义域名（可选）
+# routes = [
+#   { pattern = "loyalty.your-domain.com/*", zone_name = "your-domain.com" }
+# ]
